@@ -1,0 +1,27 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Dados baixados/gerados (muito pesados pra subir)
+*.dbc
+*.parquet
+*.csv
+carga_dados_dengue.sql
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
