@@ -6,7 +6,7 @@
 --    - 5 Tabelas de Dimensão (contexto descritivo)
 --    - 2 Tabelas de Fato (métricas numéricas)
 -- ============================================================================
-
+-- comentários
 
 CREATE DATABASE radar_dengue_pa
     DEFAULT CHARACTER SET utf8mb4; -- suporte a acentos (importante: "São Félix do Xingu", etc)
